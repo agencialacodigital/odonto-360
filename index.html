@@ -1,4 +1,23 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '677311255372545');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=677311255372545&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head><body>
 <title>Odonto 360º</title>
+<meta name="claude:search" content="Página de vendas do programa Odonto 360º, da Klub Odontologia Inteligente, para dentistas que querem abrir, administrar e fazer crescer uma clínica odontológica. Apresenta os oito módulos, materiais de apoio, comunidade, os especialistas, o preço com parcelamento, a garantia de 7 dias e perguntas frequentes. Visual claro em tons de verde, com foto de fundo no topo e um botão pulsante de WhatsApp no canto. Também conhecida como landing page ou carta de vendas de curso online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
@@ -243,6 +262,27 @@ a{color:inherit}
 .foot{margin-top:clamp(48px,6vw,80px);padding-top:26px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:baseline}
 .foot b{font-size:.75rem;font-weight:800;letter-spacing:.16em;color:#fff}
 .foot i{font-size:.85rem;color:var(--on-dark-muted)}
+
+/* preço, garantia e botão do WhatsApp */
+.offer .invest{padding:20px 22px 22px;border-radius:var(--r-md);background:var(--tint)}
+.offer .invest h3{margin-bottom:10px}
+.price{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.1em .4em;color:var(--ink);max-width:none}
+.price__x{font-size:1.15rem;font-weight:700}
+.price__v{font-size:clamp(2.2rem,5.2vw,3rem);font-weight:900;letter-spacing:-.035em;line-height:1;color:var(--green-700);font-variant-numeric:tabular-nums}
+.price__ast{font-size:1.4rem;font-weight:700;color:var(--muted)}
+.price__alt{margin:10px 0 0;font-size:1.05rem;font-weight:700;color:var(--ink-2);max-width:none}
+.seal__in{display:grid;justify-items:center;line-height:1}
+.seal__in b{font-size:clamp(4.2rem,9vw,5.8rem);font-weight:900;letter-spacing:-.05em}
+.seal__in span{margin-top:8px;font-size:1rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.guar__big{margin:6px 0 0;padding:18px 22px;border-radius:var(--r-md);background:var(--green-800);color:#fff;font-size:clamp(1.2rem,2.2vw,1.55rem);font-weight:800;letter-spacing:-.015em;line-height:1.25;max-width:none}
+.wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:80;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 12px 26px -8px rgba(0,0,0,.45);text-decoration:none;transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wa::before,.wa::after{content:"";position:absolute;inset:0;border-radius:50%;background:#25d366;opacity:.55;z-index:-1;animation:wa-pulse 2.2s ease-out infinite}
+.wa::after{animation-delay:1.1s}
+@keyframes wa-pulse{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.9);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wa::before,.wa::after{animation:none;opacity:0}}
+@media (max-width:640px){.wa{width:56px;height:56px;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px))}}
 
 /* responsivo */
 /* Em telas menores o texto não cabe ao lado do dentista: a foto vira uma faixa no topo
@@ -580,8 +620,8 @@ a{color:inherit}
         <ul class="checks"><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Programa Odonto 360º, com oito módulos.</span></li><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Aulas sobre estruturação, administração e crescimento de clínicas.</span></li><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Manual e materiais complementares.</span></li><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Conteúdos sobre planejamento estratégico e financeiro.</span></li><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Orientações sobre marketing e relacionamento.</span></li><li><span class="tick"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span><span>Comunidade de apoio e esclarecimento de dúvidas.</span></li></ul>
         <div class="invest">
           <h3>SEU INVESTIMENTO</h3>
-          <p class="fill">[INSERIR CONDIÇÃO COMERCIAL]</p>
-          <p class="fill">[INSERIR VALOR À VISTA E PARCELAMENTO]</p>
+          <p class="price"><span class="price__x">12 x de</span> <strong class="price__v">R$ 103,11</strong> <span class="price__ast">*</span></p>
+          <p class="price__alt">Ou R$ 997,00 à vista</p>
         </div>
         <a class="btn btn--block" href="#oferta" data-buy>QUERO GARANTIR MINHA VAGA NO ODONTO 360º <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
         <p class="offer__note">O conhecimento certo pode ajudar você a evitar decisões equivocadas e desenvolver um negócio mais organizado.</p>
@@ -594,12 +634,12 @@ a{color:inherit}
 <section class="sec bg-paper s13">
   <div class="wrap">
     <div class="guar">
-      <div class="guar__seal"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></div>
+      <div class="guar__seal"><div class="seal__in"><b>7</b><span>dias</span></div></div>
       <div>
         <h2>Conheça o programa e decida com tranquilidade.</h2>
         <p>Sabemos que investir na sua formação é uma decisão importante.</p>
         <p>Por isso, queremos que você tenha clareza sobre o conteúdo e sobre como o Odonto 360º pode contribuir para seu desenvolvimento profissional.</p>
-        <p class="fill">[INSERIR AQUI AS CONDIÇÕES DE GARANTIA E REEMBOLSO EFETIVAMENTE OFERECIDAS]</p>
+        <p class="guar__big">7 dias de garantia incondicional.</p>
         <a class="btn" href="#oferta" data-buy>QUERO ME INSCREVER NO ODONTO 360º <svg class="ic " aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
       </div>
     </div>
@@ -635,9 +675,11 @@ a{color:inherit}
 
 </main>
 
+<a class="wa" href="https://wa.me/5535997029291?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Odonto%20360%C2%BA." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><g transform="translate(6.2 5.7) scale(.5)" stroke-width="3.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg></a>
+
 <script>
-/* Cole aqui o link de checkout. Enquanto estiver vazio, os botões levam para a seção de oferta. */
-var CHECKOUT_URL = '';
+/* Link do checkout (Hotmart). Os botões de compra (data-buy) abrem este endereço. */
+var CHECKOUT_URL = 'https://pay.hotmart.com/A105911858J?checkoutMode=10';
 (function () {
   if (!CHECKOUT_URL) return;
   var links = document.querySelectorAll('a[data-buy]');
@@ -648,3 +690,5 @@ var CHECKOUT_URL = '';
   }
 })();
 </script>
+
+</body></html>
